@@ -25,12 +25,12 @@ jobs:
             assert.equal(response.status(),200);
             await page.waitForFunction(()=>window.dj?.ready);
             await page.waitForSelector('#tab-course');
-            if(await page.locator('#course-close').isVisible())await page.locator('#course-close').click();
+            await page.locator('#tutor-course[open] #course-close').waitFor({state:'visible',timeout:15000});await page.locator('#course-close').click();await page.locator('#tutor-course').waitFor({state:'hidden'});console.log('Tutor cerrado');
             await page.locator('#mode-free').click();
             await page.locator('#library [data-load="A"]').first().click();
-            await page.waitForFunction(()=>window.dj.decks.A.buffer&&!window.dj.loading.A);
+            await page.waitForFunction(()=>window.dj.decks.A.buffer&&!window.dj.loading.A);console.log('Pista cargada');
             await page.locator('#play-A').click();
-            await page.waitForFunction(()=>window.dj.decks.A.playing);
+            await page.waitForFunction(()=>window.dj.decks.A.playing);console.log('PLAY confirmado');
             const track=await page.locator('#track-A').innerText();
             await page.locator('#record-format').selectOption('audio');
             await page.locator('#record-start').click();
