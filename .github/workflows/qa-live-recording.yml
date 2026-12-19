@@ -1,0 +1,61 @@
+name: Prueba real de grabación publicada
+on:
+  push:
+    branches: [qa-live-recording]
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install browser driver
+        run: npm install --no-save playwright-core
+      - name: Test live Pages
+        run: |
+          mkdir -p evidence
+          node <<'JS'
+          const {chromium}=require('playwright-core');
+          const fs=require('fs');const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
+            const page=await browser.newPage({viewport:{width:1440,height:1000}});
+            page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+            const response=await page.goto('https://uptobe8.github.io/DJ-AITOR-STUDIO/?qa=live-recording',{waitUntil:'domcontentloaded'});
+            assert.equal(response.status(),200);
+            await page.waitForFunction(()=>window.dj?.ready);
+            await page.waitForSelector('#tab-course');
+            if(await page.locator('#course-close').isVisible())await page.locator('#course-close').click();
+            await page.locator('#mode-free').click();
+            await page.locator('#library [data-load="A"]').first().click();
+            await page.waitForFunction(()=>window.dj.decks.A.buffer&&!window.dj.loading.A);
+            await page.locator('#play-A').click();
+            await page.waitForFunction(()=>window.dj.decks.A.playing);
+            const track=await page.locator('#track-A').innerText();
+            await page.locator('#record-format').selectOption('audio');
+            await page.locator('#record-start').click();
+            await page.waitForFunction(()=>window.dj.recording?.rec.state==='recording');
+            await page.waitForTimeout(8000);
+            await page.screenshot({path:'evidence/mesa-grabando.png'});
+            await page.locator('#record-stop').click();
+            await page.waitForFunction(()=>window.dj.sessions.length>0&&window.dj.recording===null);
+            const result=await page.evaluate(async()=>{const s=window.dj.sessions[0];return {track:s.initial.decks.A.track,duration:s.duration,bytes:s.blob.size,mime:s.blob.type,playing:s.initial.decks.A.playing,base64:await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(s.blob);})};});
+            assert.equal(result.track,track);assert.equal(result.playing,true);assert(result.bytes>2000);assert(result.duration>=7);
+            fs.writeFileSync('evidence/Prueba-DJ-Aitor.webm',Buffer.from(result.base64,'base64'));
+            delete result.base64;
+            await page.locator('#play-A').click();
+            await page.locator('#tab-sessions').click();
+            await page.screenshot({path:'evidence/sesion-guardada.png'});
+            console.log('RESULT',JSON.stringify(result));fs.writeFileSync('evidence/resultado.json',JSON.stringify(result,null,2));
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          ffmpeg -hide_banner -i evidence/Prueba-DJ-Aitor.webm -af volumedetect -f null - 2> evidence/audio-verificacion.txt
+          cat evidence/audio-verificacion.txt
+          ffmpeg -y -i evidence/Prueba-DJ-Aitor.webm -c:a libmp3lame -b:a 128k evidence/Prueba-DJ-Aitor.mp3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba-real-DJ-Aitor
+          path: evidence/
+          retention-days: 7
