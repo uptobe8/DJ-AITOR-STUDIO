@@ -1,0 +1,31 @@
+name: Tutor Pro validation
+on:
+  push:
+    branches: [v3-tutor-pro]
+    paths: ['index.html','qa/tutor-pro.cjs','.github/workflows/tutor-pro.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - if: matrix.engine == 'webkit'
+        run: npx playwright install --with-deps webkit
+      - name: Course validation
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          python3 -m http.server 8080 >/tmp/dj-server.log 2>&1 &
+          sleep 1
+          node qa/tutor-pro.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tutor-${{ matrix.engine }}
+          path: mobile-*.png
