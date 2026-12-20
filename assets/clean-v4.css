@@ -1,0 +1,50 @@
+/* AURA 4.1: one instruction, one primary action, secondary controls on demand. */
+.shell{padding-top:12px}
+.header{padding:0 0 11px!important;align-items:center}
+.header .brand small,.header .db,.header .version{display:none!important}
+.header .brand{gap:9px}
+.header .brandmark{width:35px;height:35px;font-size:21px;border-radius:4px}
+.header .brand h1{font-size:15px;letter-spacing:.13em}
+#studio-menu-toggle{background:#15171b;border:1px solid #44474d;border-radius:5px;padding:8px 13px;font-size:12px;font-weight:650;color:#eeede9;min-height:36px}
+#studio-menu{margin:8px 0 12px;padding:13px;border:1px solid #3c3b3e;background:#141417;border-radius:7px}
+#studio-menu>small{display:block;color:#9e9a94;font-size:9px;letter-spacing:.14em;font-weight:650;margin:10px 0 5px}
+#studio-menu>small:first-child{margin-top:0}
+#studio-menu .nav{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+#studio-menu .nav button{padding:10px 5px;font-size:12px;min-height:38px;border:1px solid #3b3c40;border-radius:4px;background:#1a1b1e;color:#eeece7}
+#studio-menu .nav button.selected,#studio-menu .modes button.selected{border-color:#b99664;color:#f5d7a4;background:#33271c}
+#studio-menu .modes{display:flex;width:100%;margin:0;gap:4px;padding:3px;background:#0e0e10;border:1px solid #333337}
+#studio-menu .modes button{flex:1;min-height:36px;font-size:12px;padding:7px 4px;color:#ddd9d2}
+.menu-options{display:flex;gap:5px;flex-wrap:wrap}
+.menu-options button{font-size:11px;min-height:36px;background:#202025;border:1px solid #454448;color:#e8e4de;border-radius:4px;flex:1}
+#studio-menu .audio-status-bar{margin:8px 0 0;background:#111114;border-color:#343336}
+#view-mixer{padding-top:10px}
+#view-mixer>.topbar{margin:0 0 8px;padding:6px;border-radius:5px}
+#view-mixer>.topbar[hidden]{display:none!important}
+#view-mixer>.topbar .recordbar{width:100%;justify-content:flex-end}
+#academy-panel{padding:0!important;margin-bottom:9px!important;border:0!important;background:transparent!important;box-shadow:none!important}
+#academy-panel>.legacy-tutor-status,#academy-panel>.legacy-tutor-tools{display:none!important}
+#aura-stage{margin:0!important;border-radius:8px;padding:8px 19px 8px 8px;min-height:170px;grid-template-columns: minmax(150px,200px) minmax(0,1fr);background:radial-gradient(ellipse at 18% 50%,#33201955,transparent 58%),#0b0b0f}
+#orbe-main{max-height:178px;width:100%;max-width:180px}
+.aura-identity{margin-top:-7px;margin-bottom:5px}
+#aura-state{font-size:7px;letter-spacing:.07em}
+.aura-conversation{padding:7px 0}
+#aura-progress-tiny{display:block;color:#b29c7b;font-size:9px;letter-spacing:.08em;margin-bottom:7px}
+#aura-greeting{font-size:clamp(20px,2.4vw,27px)!important;margin:0 0 6px!important}
+#aura-message{font-size:14px!important;line-height:1.45!important;margin-bottom:9px!important}
+#aura-stage button{min-height:34px;padding:7px 11px;font-size:11px}
+#aura-stage #aura-actions button{background:transparent;color:#c7af91;border-color:#594533;padding:5px 10px;min-height:28px}
+#aura-stage #aura-initial .aura-primary{min-height:39px;font-size:12px}
+#aura-stage #tutor-feedback,#aura-stage #tutor-live{font-size:11px!important;line-height:1.35;color:#dbc098;margin:6px 0 0;min-height:0}
+#aura-stage #tutor-live{display:block;color:#dcc7ac}
+#aura-stage #tutor-live:empty{display:none}
+#aura-stage #aura-ask{margin:8px 0 0;padding-top:8px}
+.aura-help-actions{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.aura-help-actions button{flex:1;font-size:10px!important;padding:5px!important}
+#aura-detail{display:grid;grid-template-columns:1fr;gap:8px;background:#17161a;border:1px solid #332a24;border-radius:4px;margin-top:8px;padding:8px}
+#aura-detail b{font-size:9px;color:#cfb089;text-transform:uppercase;letter-spacing:.09em}
+#aura-detail p{font-size:11px!important;line-height:1.4;margin:3px 0}
+#pulse-practice{margin:8px 0 0}
+#tutor-floating .floating-actions #floating-tutor{display:none}
+#tutor-floating{max-width:390px}
+@media(min-width:950px){.shell{max-width:1440px}#aura-stage{min-height:155px;grid-template-columns:170px minmax(0,1fr);padding:4px 19px 5px 4px}#orbe-main{max-width:155px;max-height:155px}#studio-menu{max-width:660px;margin-left:auto}#view-mixer{padding-top:12px}}
+@media(max-width:720px){.shell{padding:8px 8px 18px}.header{padding-bottom:9px!important}.header .brandmark{width:31px;height:31px;font-size:19px}.header .brand h1{font-size:14px}#studio-menu-toggle{min-height:32px;padding:6px 10px;font-size:11px}#view-mixer{padding-top:8px}#aura-stage{grid-template-columns:minmax(83px,27%) minmax(0,1fr);min-height:0;gap:5px;padding:7px 9px 9px 3px}.aura-visual{padding-top:7px}.aura-identity{margin-top:0;margin-bottom:0;gap:3px}.aura-identity b{font-size:9px;letter-spacing:.2em}#orbe-main{max-width:112px;max-height:112px}#aura-state{font-size:6.5px}#aura-greeting{font-size:18px!important;line-height:1.1}#aura-message{font-size:13px!important;line-height:1.4!important;margin-bottom:7px!important}#aura-stage #aura-initial .aura-primary{min-height:35px;font-size:11px}#aura-stage #aura-actions button{min-height:28px;font-size:10px}#aura-progress-tiny{font-size:8px;margin-bottom:5px}.aura-conversation{padding:5px 0 2px}#aura-stage #tutor-feedback,#aura-stage #tutor-live{font-size:10px!important}#academy-panel{margin-bottom:8px!important}#studio-menu .nav button{font-size:11px}.aura-help-actions button{min-height:32px}#view-mixer>.topbar .recordbar{justify-content:flex-start}.recordbar select{max-width:145px}}
