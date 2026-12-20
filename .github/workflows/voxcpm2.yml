@@ -1,0 +1,37 @@
+name: Generate VoxCPM2 AURA
+on:
+  push:
+    branches: [aura-voxcpm2]
+    paths: ['qa/generate-voxcpm2.py','.github/workflows/voxcpm2.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install voxcpm soundfile
+          sudo apt-get install -y ffmpeg
+      - run: python qa/generate-voxcpm2.py
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          m=json.loads(Path('voices-voxcpm2/manifest.json').read_text())
+          assert len(m['clips'])==49
+          p=Path('index.html')
+          s=p.read_text()
+          assert "fetch('voices-v4/" in s
+          p.write_text(s.replace("fetch('voices-v4/","fetch('voices-voxcpm2/"))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html voices-voxcpm2
+          git commit -m 'Replace AURA narration with verified VoxCPM2 clips'
+          git push origin HEAD:aura-voxcpm2
