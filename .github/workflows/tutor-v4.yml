@@ -1,0 +1,31 @@
+name: V4 tutor and touch regression
+on:
+  push:
+    branches: [v4-orbe-tutor]
+    paths: ['index.html','assets/tutor-v4.css','qa/tutor-v4.cjs','.github/workflows/tutor-v4.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - if: matrix.engine == 'webkit'
+        run: npx playwright install --with-deps webkit
+      - name: Validate touch and training
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          python3 -m http.server 8080 >/tmp/dj-server.log 2>&1 &
+          sleep 1
+          node qa/tutor-v4.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tutor-v4-${{ matrix.engine }}
+          path: v4-*.png
