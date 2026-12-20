@@ -152,7 +152,7 @@ async function speakFile(file,manual=false){
  if(!file||(!speaking&&!manual))return;stopVoice();const ticket=voiceTicket;lastClip=file;
  try{
   const ctx=await dj.audio();
-  let buf=voiceBuffers.get(file);if(!buf){const response=await fetch('voices-v4/'+file,{cache:'force-cache'});if(!response.ok)throw Error('voice '+response.status);buf=await ctx.decodeAudioData(await response.arrayBuffer());voiceBuffers.set(file,buf);}
+  let buf=voiceBuffers.get(file);if(!buf){const response=await fetch('voices-voxcpm2/'+file,{cache:'force-cache'});if(!response.ok)throw Error('voice '+response.status);buf=await ctx.decodeAudioData(await response.arrayBuffer());voiceBuffers.set(file,buf);}
   if(ticket!==voiceTicket||ctx.state!=='running')return;
   if(!voiceAnalyser){voiceAnalyser=ctx.createAnalyser();voiceAnalyser.fftSize=512;voiceGain=ctx.createGain();voiceGain.gain.value=.93;voiceAnalyser.connect(voiceGain).connect(ctx.destination);}
   const s=ctx.createBufferSource();s.buffer=buf;s.connect(voiceAnalyser);voiceSource=s;voiceSpeaking=true;voiceStatus='';
