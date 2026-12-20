@@ -1,0 +1,198 @@
+[
+  {
+    "file": "basics-1.mp3",
+    "text": "Vamos a hacer sonar tu primera canción. He preparado el plato A. Dale al botón verde de reproducción."
+  },
+  {
+    "file": "basics-2.mp3",
+    "text": "¿Lo oyes? Bien. Prueba a pararlo con ese mismo botón."
+  },
+  {
+    "file": "basics-3.mp3",
+    "text": "Perfecto. Ahora vuelve a darle. La canción seguirá donde la dejaste."
+  },
+  {
+    "file": "basics-4.mp3",
+    "text": "Vamos a bajar un poco el sonido. Busca el volumen general y déjalo sobre la mitad."
+  },
+  {
+    "file": "library-1.mp3",
+    "text": "Vamos a elegir tú la música. Busca Neon District y toca la letra A."
+  },
+  {
+    "file": "library-2.mp3",
+    "text": "Bien. Ahora carga Sol de Medianoche en el plato B. No lo pongas en marcha todavía."
+  },
+  {
+    "file": "library-3.mp3",
+    "text": "Dale a reproducir en el plato A. Ya tienes tu canción y la siguiente preparada."
+  },
+  {
+    "file": "rhythm-1.mp3",
+    "text": "Dale al plato A y escucha los golpes graves del bombo. No hace falta tocar nada más todavía."
+  },
+  {
+    "file": "rhythm-2.mp3",
+    "text": "Vamos a seguir el bombo. Toca el pad cuando oigas cada golpe."
+  },
+  {
+    "file": "tempo-1.mp3",
+    "text": "Pon en marcha A. Será nuestra referencia para igualar las dos canciones."
+  },
+  {
+    "file": "tempo-2.mp3",
+    "text": "Mira el número de la velocidad de cada plato. Baja un poco el pich de B, hasta que casi coincidan."
+  },
+  {
+    "file": "tempo-3.mp3",
+    "text": "Eso es. Ahora prueba el botón sinc de B y fíjate en cómo iguala la velocidad por ti."
+  },
+  {
+    "file": "cue-1.mp3",
+    "text": "Vamos a preparar la siguiente canción. Toca un punto de la onda naranja del plato B."
+  },
+  {
+    "file": "cue-2.mp3",
+    "text": "Ahora guarda ese punto con el botón set kiu. Es como poner un marcador en la canción."
+  },
+  {
+    "file": "cue-3.mp3",
+    "text": "Muévete a otro sitio de la onda. Así veremos si el marcador funciona."
+  },
+  {
+    "file": "cue-4.mp3",
+    "text": "Pulsa kiu. ¿Ves cómo vuelve al punto que elegiste?"
+  },
+  {
+    "file": "phase-1.mp3",
+    "text": "Pon en marcha A. Escucha el golpe del bombo."
+  },
+  {
+    "file": "phase-2.mp3",
+    "text": "Pulsa sinc en B. Con eso igualamos la velocidad, pero aún pueden no coincidir los golpes."
+  },
+  {
+    "file": "phase-3.mp3",
+    "text": "Pon en marcha B. Voy a dejar que escuches las dos canciones juntas."
+  },
+  {
+    "file": "phase-4.mp3",
+    "text": "Escucha si hay un doble golpe. Mueve B un poco con los botones menos y más. Cuando estén cerca de cero, pulsa comprobar."
+  },
+  {
+    "file": "phrase-1.mp3",
+    "text": "Pon en marcha A. Cuenta conmigo los cuatro golpes de cada compás: uno, dos, tres, cuatro."
+  },
+  {
+    "file": "phrase-2.mp3",
+    "text": "Escucha el principio de un nuevo bloque de ocho compases. Cuando empiece, toca marcar frase. Puedes mirar el contador."
+  },
+  {
+    "file": "first-mix-1.mp3",
+    "text": "Vamos a mezclar de verdad. Pon en marcha la primera canción en A."
+  },
+  {
+    "file": "first-mix-2.mp3",
+    "text": "Pulsa sinc en B para preparar la segunda canción a la misma velocidad."
+  },
+  {
+    "file": "first-mix-3.mp3",
+    "text": "Pon en marcha B. De momento solo escuchamos principalmente A."
+  },
+  {
+    "file": "first-mix-4.mp3",
+    "text": "Ahora viene la mezcla. Lleva el deslizador de izquierda a derecha despacito, dejando que una canción sustituya a la otra."
+  },
+  {
+    "file": "eq-1.mp3",
+    "text": "Pon en marcha A. Vamos a escuchar de qué está hecha una canción."
+  },
+  {
+    "file": "eq-2.mp3",
+    "text": "Baja el control de graves. ¿Notas cómo pierde fuerza el bombo? Déjalo en menos seis o menos."
+  },
+  {
+    "file": "eq-3.mp3",
+    "text": "Devuelve los graves al centro. Ahora recuperamos el sonido original."
+  },
+  {
+    "file": "eq-4.mp3",
+    "text": "Prueba con los medios. Bájalo hasta menos seis y escucha la diferencia."
+  },
+  {
+    "file": "eq-5.mp3",
+    "text": "Por último, baja los agudos. Escucha cómo cambia el brillo de la percusión."
+  },
+  {
+    "file": "channels-1.mp3",
+    "text": "Pon en marcha A. Vamos a controlar cuánto se escucha una canción."
+  },
+  {
+    "file": "channels-2.mp3",
+    "text": "Baja el volumen de A hasta más o menos un tercio."
+  },
+  {
+    "file": "channels-3.mp3",
+    "text": "Bien. Vuelve a subir ese canal poco a poco, cerca del ochenta por ciento."
+  },
+  {
+    "file": "channels-4.mp3",
+    "text": "Ahora baja el volumen general a cerca del cuarenta por ciento. Este afecta a toda la mesa."
+  },
+  {
+    "file": "record-1.mp3",
+    "text": "Vamos a guardar tu trabajo. Pon en marcha A."
+  },
+  {
+    "file": "record-2.mp3",
+    "text": "Pulsa grabar. Deja que suene la música unos segundos."
+  },
+  {
+    "file": "record-3.mp3",
+    "text": "Cuando hayan pasado al menos tres segundos, pulsa parar. Luego podrás escuchar y exportar tu sesión."
+  },
+  {
+    "file": "welcome.mp3",
+    "text": "Hola, soy Aura. No necesitas saber nada de música para empezar. He preparado dos canciones para que aprendamos juntos. Tú marcas el ritmo, y yo te acompaño."
+  },
+  {
+    "file": "complete.mp3",
+    "text": "¡Eso es! Lo has conseguido. Ya tienes una técnica más. Cuando estés preparado, seguimos."
+  },
+  {
+    "file": "help-bpm.mp3",
+    "text": "Be pe eme significa pulsaciones por minuto. Si dos canciones tienen el mismo tempo, van a la misma velocidad. Pero también tenemos que hacer coincidir sus golpes."
+  },
+  {
+    "file": "help-sync.mp3",
+    "text": "Sinc iguala la velocidad de las canciones. Después escucha los bombos para comprobar si coinciden. No es lo mismo igualar la velocidad que alinear los golpes."
+  },
+  {
+    "file": "help-cue.mp3",
+    "text": "Kiu es una marca en la canción. Primero eliges el punto en la onda, lo guardas con set kiu y luego puedes volver a él."
+  },
+  {
+    "file": "help-cross.mp3",
+    "text": "El deslizador de mezcla hace una transición entre los dos platos. A la izquierda escuchas A. A la derecha, B. En el centro oyes los dos. Prueba a moverlo poco a poco."
+  },
+  {
+    "file": "help-eq.mp3",
+    "text": "Los graves tienen el bombo y el bajo. Los medios dan cuerpo a los instrumentos y las voces. Los agudos aportan brillo. Escucha qué cambia al mover cada uno."
+  },
+  {
+    "file": "help-volume.mp3",
+    "text": "Cada canal tiene su volumen. El máster controla toda la mezcla. Si no oyes nada, comprueba el sonido activo, los dos volúmenes y el deslizador de mezcla."
+  },
+  {
+    "file": "help-beat.mp3",
+    "text": "Un pulso es un golpe regular. Cuatro pulsos forman un compás. Escucha el bombo y sigue las luces. Si dos bombos no coinciden, puedes ajustar la fase."
+  },
+  {
+    "file": "help-pitch.mp3",
+    "text": "El pich cambia la velocidad de la canción. En esta mesa cambia también su tono. Úsalo para igualar el tempo de las dos canciones."
+  },
+  {
+    "file": "help-record.mp3",
+    "text": "Pulsa grabar, deja sonar tu mezcla y pulsa parar. En mis sesiones podrás escuchar o exportar la grabación."
+  }
+]

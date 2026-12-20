@@ -1,0 +1,66 @@
+/* AURA | expressive tutor, gold glass and physical touch surfaces */
+button,[role=button],input[type=range],select,.wave,.loadbuttons,.transport{touch-action:manipulation}
+button,.wave,.platter,.loadbuttons,.transport{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#academy-panel{display:block!important;background:#0b0c11!important;border:1px solid #55422c!important;border-left:1px solid #55422c!important;padding:14px 18px!important;box-shadow:0 12px 30px #0005!important;overflow:visible}
+#academy-panel[hidden]{display:none!important}
+#aura-stage{display:grid;grid-template-columns: minmax(200px,270px) minmax(0,1fr);align-items:center;gap:14px;min-height:222px;isolation:isolate;background:radial-gradient(ellipse at 18% 49%,#281b1a66,transparent 58%),linear-gradient(116deg,#09090e,#15131a 83%);border:1px solid #634a2e66;border-radius:8px;padding:8px 18px 8px 8px;margin-bottom:10px}
+.aura-visual{display:flex;flex-direction:column;align-items:center;min-width:0;position:relative}
+#orbe-main{display:block;width:min(100%,244px);aspect-ratio:1;max-height:232px}
+.aura-identity{display:flex;align-items:center;justify-content:center;gap:8px;font-size:9px;letter-spacing:.13em;color:#d5b68b;white-space:nowrap;margin-top:-9px;margin-bottom:8px}
+.aura-identity b{font-size:11px;color:#ffe1a6;letter-spacing:.32em;font-weight:650}
+.aura-dot{width:5px;height:5px;border-radius:50%;background:#ffbf69;box-shadow:0 0 8px #f4a54f}
+#aura-state{font-size:8px;font-weight:600;letter-spacing:.09em;color:#c5ab86}
+.aura-conversation{min-width:0;padding:13px 10px 12px 0}
+.aura-kicker{color:#d5ae78;letter-spacing:.22em;font-size:9px;font-weight:700;margin-bottom:10px}
+#aura-greeting{font-size:clamp(23px,3vw,34px)!important;font-weight:550;letter-spacing:-.04em;line-height:1.04;margin:0 0 10px!important;color:#fff4df}
+#aura-message{color:#e8e1da!important;font-size:clamp(14px,1.5vw,17px)!important;line-height:1.55!important;max-width:660px;margin:0 0 14px!important}
+#aura-initial,#aura-actions,#aura-complete{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#aura-stage button{border-radius:5px;background:#1f1b1b;border:1px solid #72583b88;color:#f9ddad;font-size:11px;min-height:39px;padding:9px 13px;font-weight:650;letter-spacing:0}
+#aura-stage button:hover{border-color:#e7ad66;background:#34261b}
+#aura-stage button.aura-primary{background:linear-gradient(120deg,#f7dca6,#e7a65a);color:#281c13;border-color:#f5d69c;font-weight:750}
+#aura-ask{margin-top:11px;border-top:1px solid #59462d;padding-top:10px}
+#aura-ask label{font-size:11px;color:#e8c99a;font-weight:650;display:block;margin:0 0 5px}
+.aura-ask-row{display:flex;gap:6px;align-items:stretch}
+#tutor-question{background:#0b0c11;border:1px solid #6b543b;color:#fff1df;border-radius:5px;padding:10px;min-width:0;flex:1;font-size:16px}
+#tutor-answer{margin:8px 0!important;font-size:13px!important;line-height:1.45!important;color:#e8d5be!important}
+#aura-ask small{color:#ab9e8e;font-size:10px}
+#academy-panel>.tutor-context{margin-top:6px;background:#14151b!important;border:1px solid #383239!important;gap:12px!important}
+#academy-panel>.tutor-context b{color:#efc287}
+#academy-panel>.tutor-tools{margin:9px 0 6px}
+#academy-panel>.tutor-tools button,#academy-panel>.tutor-tools select{min-height:38px}
+#academy-panel>.tutor-tools #lesson-start{background:#c9ae7a;color:#171410;border-color:#e8c99a}
+#academy-panel>.tutor-tools #tutor-next{display:none!important}
+#academy-panel>#tutor-feedback{color:#f4d0a0;font-size:12px;min-height:0;margin:6px 0}
+#academy-panel>#tutor-live{color:#d2c1ae;font-size:12px;margin:4px 0}
+#academy-panel>div:not(#aura-stage):first-of-type{width:auto}
+#academy-panel #lesson-name{font-size:15px;line-height:1.3}
+#academy-panel #lesson-text{font-size:12px;color:#b9b8ba}
+#academy-panel #academy-heading{color:#c4a471}
+#academy-panel .lesson-meta{margin-top:5px}
+#academy-panel .step.done{background:#f6cb8b}
+#academy-panel .step.current{background:#fff1d2}
+#pulse-practice{padding:14px;background:linear-gradient(135deg,#211710,#101014);border:1px solid #795836;border-radius:7px;margin-top:8px}
+.pulse-heading{display:flex;align-items:center;justify-content:space-between;font-size:10px;letter-spacing:.14em;color:#deb47e;margin-bottom:10px}
+.pulse-heading strong{font-size:12px;letter-spacing:0;color:#ffe2ae}
+#pulse-lights{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#pulse-lights i{height:7px;border-radius:4px;background:#413328;border:1px solid #735b3d}
+#pulse-lights i.earned{background:#f4c578;border-color:#ffe8b6;box-shadow:0 0 9px #edb66480}
+.pulse-coach{font-size:12px;color:#e2c9ac;padding:9px 0}
+#mark-pulse{touch-action:none!important;display:block;width:100%;height:84px;font-size:18px!important;letter-spacing:.16em!important;user-select:none;-webkit-touch-callout:none;border-radius:5px;background:linear-gradient(180deg,#564029,#261e1a)!important;border:2px solid #bd8f51;color:#ffe6bf;box-shadow:inset 0 1px 2px #ffecbb35,0 3px 0 #070708;transition:background .08s,border-color .08s}
+#mark-pulse.on-beat{background:linear-gradient(180deg,#ffdfa4,#e8ae62)!important;color:#2e1b0c;border-color:#fff0c8;box-shadow:0 0 17px #e8ad6170}
+#mark-pulse:active{transform:translateY(2px);box-shadow:none}
+#tutor-floating{border:1px solid #b58b54!important;border-left:3px solid #e8ba7a!important;background:#121014f7!important;max-width:440px;padding:7px 10px!important}
+.aura-dock{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;align-items:center}
+#orbe-dock{display:block;width:62px;height:62px}
+#tutor-floating b{color:#eac18a!important;letter-spacing:.12em!important}
+#tutor-floating p{color:#fff2db!important;font-size:12px!important;line-height:1.35!important;margin:3px 0!important}
+#floating-live{color:#d9c0a1!important;font-size:10px!important}
+#tutor-floating .floating-actions{justify-content:flex-end;gap:5px}
+#tutor-floating .floating-actions button{background:#211b1a;border-color:#63472f;color:#f4d2a0;font-size:10px;min-height:30px;padding:4px 8px}
+#tutor-floating .floating-actions button.accent{background:#e8b674;color:#1b1009}
+.aura-demo-pulse{animation:auraDemo .42s ease-in-out infinite alternate!important}
+@keyframes auraDemo{to{outline:4px solid #ffe4a0;box-shadow:0 0 18px #f8c46a;transform:scale(1.025)}}
+.guide{outline-color:#f6c98a!important;box-shadow:0 0 0 4px #efbb6c29,0 0 17px #e8bb7655!important;scroll-margin:135px!important}
+@media(min-width:950px){#academy-panel>.tutor-context{display:grid;grid-template-columns:1fr 1fr}.aura-conversation{padding-right:20px}#pulse-practice{max-width:680px;margin-left:auto;margin-right:auto}}
+@media(max-width:720px){#academy-panel{padding:7px!important}#aura-stage{grid-template-columns: minmax(98px,31%) minmax(0,1fr);min-height:0;gap:7px;padding:7px 8px 9px 3px;margin-bottom:8px;align-items:start}.aura-visual{padding-top:12px}#orbe-main{max-height:136px;width:100%}.aura-identity{flex-wrap:wrap;gap:4px;line-height:1.1;margin-top:0}.aura-identity b{font-size:10px}.aura-dot{width:4px;height:4px}#aura-state{flex:1 1 100%;text-align:center;font-size:7px;white-space:normal}.aura-conversation{padding:8px 0 4px}.aura-kicker{font-size:7px;letter-spacing:.13em;margin-bottom:6px}#aura-greeting{font-size:20px!important;margin-bottom:6px!important}#aura-message{font-size:13px!important;line-height:1.4!important;margin-bottom:8px!important}#aura-stage button{font-size:10px;min-height:34px;padding:6px 8px}#aura-initial,#aura-actions,#aura-complete{gap:4px}#aura-ask{margin-top:7px}#tutor-question{width:100%;font-size:16px;padding:7px}.aura-ask-row{flex-wrap:wrap}.aura-ask-row button{width:100%}#academy-panel>.tutor-context{gap:5px!important;padding:7px!important}#academy-panel #lesson-text{font-size:11px}#academy-panel>.tutor-tools{gap:5px}#academy-panel>.tutor-tools button{font-size:11px;min-height:34px}#pulse-practice{padding:10px}#mark-pulse{height:92px;font-size:15px!important}#tutor-floating{width:calc(100% - 18px)!important;bottom:max(7px,env(safe-area-inset-bottom))!important}#tutor-floating .aura-dock{grid-template-columns:48px minmax(0,1fr);gap:6px}#orbe-dock{width:48px;height:48px}#tutor-floating .floating-actions{margin-top:1px}body.tutor-floating-active{padding-bottom:125px!important}}
+@media(prefers-reduced-motion:reduce){.aura-demo-pulse,.guide{animation:none!important}}
