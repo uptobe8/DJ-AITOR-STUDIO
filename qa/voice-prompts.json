@@ -1,0 +1,154 @@
+[
+  {
+    "file": "basics-1.mp3",
+    "text": "Pulsa plei en el plato A."
+  },
+  {
+    "file": "basics-2.mp3",
+    "text": "Pulsa PAUSA en el mismo botón."
+  },
+  {
+    "file": "basics-3.mp3",
+    "text": "Vuelve a pulsar plei para continuar."
+  },
+  {
+    "file": "basics-4.mp3",
+    "text": "Baja el volumen general a aproximadamente el 50 por ciento."
+  },
+  {
+    "file": "library-1.mp3",
+    "text": "Carga Neon District en el plato A."
+  },
+  {
+    "file": "library-2.mp3",
+    "text": "Carga Sol de Medianoche en el plato B."
+  },
+  {
+    "file": "library-3.mp3",
+    "text": "Reproduce la canción que acabas de cargar en A."
+  },
+  {
+    "file": "rhythm-1.mp3",
+    "text": "Reproduce A y escucha el bombo."
+  },
+  {
+    "file": "rhythm-2.mp3",
+    "text": "Marca cuatro golpes consecutivos con el botón MARCAR PULSO."
+  },
+  {
+    "file": "tempo-1.mp3",
+    "text": "Reproduce el plato A."
+  },
+  {
+    "file": "tempo-2.mp3",
+    "text": "Ajusta pich de B hasta que sus be pe eme coincidan con A."
+  },
+  {
+    "file": "tempo-3.mp3",
+    "text": "Pulsa sinc en B."
+  },
+  {
+    "file": "cue-1.mp3",
+    "text": "Pulsa la forma de onda de B para elegir un punto."
+  },
+  {
+    "file": "cue-2.mp3",
+    "text": "Pulsa SET kiu en B."
+  },
+  {
+    "file": "cue-3.mp3",
+    "text": "Desplázate a otro punto de la canción."
+  },
+  {
+    "file": "cue-4.mp3",
+    "text": "Pulsa kiu para regresar a la marca."
+  },
+  {
+    "file": "phase-1.mp3",
+    "text": "Reproduce el plato A."
+  },
+  {
+    "file": "phase-2.mp3",
+    "text": "Pulsa sinc en B para igualar las velocidades."
+  },
+  {
+    "file": "phase-3.mp3",
+    "text": "Reproduce el plato B."
+  },
+  {
+    "file": "phase-4.mp3",
+    "text": "Ajusta los golpes con menos y más en B y pulsa comprobar."
+  },
+  {
+    "file": "phrase-1.mp3",
+    "text": "Reproduce A y cuenta uno, dos, tres, cuatro."
+  },
+  {
+    "file": "phrase-2.mp3",
+    "text": "Pulsa MARCAR FRASE al comenzar un bloque de ocho compases."
+  },
+  {
+    "file": "first-mix-1.mp3",
+    "text": "Reproduce el plato A."
+  },
+  {
+    "file": "first-mix-2.mp3",
+    "text": "Pulsa sinc en el plato B."
+  },
+  {
+    "file": "first-mix-3.mp3",
+    "text": "Pulsa plei en B."
+  },
+  {
+    "file": "first-mix-4.mp3",
+    "text": "Desliza el crossfader lentamente desde A hasta B (mínimo 3 segundos)."
+  },
+  {
+    "file": "eq-1.mp3",
+    "text": "Reproduce A."
+  },
+  {
+    "file": "eq-2.mp3",
+    "text": "Baja lou (graves) de A hasta menos 6 dB o menos."
+  },
+  {
+    "file": "eq-3.mp3",
+    "text": "Devuelve lou a 0 dB."
+  },
+  {
+    "file": "eq-4.mp3",
+    "text": "Baja mid (medios) hasta menos 6 dB."
+  },
+  {
+    "file": "eq-5.mp3",
+    "text": "Baja jai (agudos) hasta menos 6 dB."
+  },
+  {
+    "file": "channels-1.mp3",
+    "text": "Pon en marcha A."
+  },
+  {
+    "file": "channels-2.mp3",
+    "text": "Baja el volumen del canal A al 30–40 %."
+  },
+  {
+    "file": "channels-3.mp3",
+    "text": "Recupera el volumen de A al 75–90 %."
+  },
+  {
+    "file": "channels-4.mp3",
+    "text": "Baja máster al 35–45 %."
+  },
+  {
+    "file": "record-1.mp3",
+    "text": "Reproduce A."
+  },
+  {
+    "file": "record-2.mp3",
+    "text": "Pulsa GRABAR con el formato Solo mezcla."
+  },
+  {
+    "file": "record-3.mp3",
+    "text": "Después de tres segundos, pulsa PARAR."
+  }
+]

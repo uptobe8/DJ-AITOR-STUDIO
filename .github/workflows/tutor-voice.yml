@@ -1,0 +1,34 @@
+name: Generate neural Spanish tutor narration
+on:
+  push:
+    branches: [v3-tutor-pro]
+    paths: ['qa/voice-prompts.json','qa/generate-voices.py','.github/workflows/tutor-voice.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+          python -m pip install 'kokoro-onnx==0.6.1' soundfile
+          curl --retry 3 -fL 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx' -o /tmp/kokoro-v1.0.int8.onnx
+          curl --retry 3 -fL 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin' -o /tmp/voices-v1.0.bin
+      - run: python qa/generate-voices.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tutor-neural-voices
+          path: voices/
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add voices
+          git commit -m 'Generate Spanish neural narration using Kokoro ONNX'
+          git pull --rebase origin v3-tutor-pro
+          git push origin HEAD:v3-tutor-pro
